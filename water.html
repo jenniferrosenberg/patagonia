@@ -1,44 +1,231 @@
 <!doctype html>
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Water, Trade Routes & Coastlines | Patagonia, Chile</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+
+        .research-section{margin:3rem 0}
+        .research-section h2{margin-bottom:1rem}
+        .map-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.5rem 0}
+        .map-card{border:1px solid rgba(80,90,75,.2);background:#fff;border-radius:12px;overflow:hidden}
+        .map-zoom{display:flex;width:100%;height:320px;padding:0;border:0;background:#f2f0e9;cursor:zoom-in;align-items:center;justify-content:center}
+        .map-zoom img{display:block;width:100%;height:100%;object-fit:cover}
+        .map-zoom:focus-visible{outline:3px solid #9b8663;outline-offset:-3px}
+        .map-zoom-hint{margin:.75rem 0 1rem;padding:.65rem 1rem;background:#f5f3ed;border-left:3px solid #9b8663;color:#666;font-size:.85rem;line-height:1.5}
+        .map-lightbox{width:min(96vw,1400px);max-width:none;max-height:94vh;padding:0;border:0;border-radius:12px;background:#171714;overflow:hidden}
+        .map-lightbox::backdrop{background:rgba(0,0,0,.82)}
+        .map-lightbox img{display:block;width:100%;height:88vh;max-height:88vh;object-fit:contain;background:#171714}
+        .map-lightbox-close{position:absolute;top:.75rem;right:.75rem;width:2.5rem;height:2.5rem;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#222;font-size:1.5rem;line-height:1;cursor:pointer}
+        .map-card .map-copy{padding:1.1rem 1.2rem}
+        .map-card h3{margin:.1rem 0 .5rem}
+        .map-credit,.small-source{font-size:.82rem;line-height:1.55;color:#666}
+        .data-table{width:100%;border-collapse:collapse;margin:1rem 0 1.5rem;font-size:.94rem}
+        .data-table th,.data-table td{padding:.75rem;border-bottom:1px solid rgba(120,120,120,.25);text-align:left;vertical-align:top}
+        .data-table th{font-weight:700}
+        .source-list li{margin:.55rem 0;overflow-wrap:anywhere}
+        .small-note{font-size:.88rem}
+        @media(max-width:700px){.map-grid{grid-template-columns:1fr}.map-zoom{height:280px}.map-lightbox{width:98vw}.map-lightbox img{height:82vh;max-height:82vh}}
+    </style>
 </head>
-
 <body>
-    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>PATAGONIA
-                <small>CHILE · EARTH SCIENCE</small></span></a><button class="menu-toggle" aria-label="Open navigation"
-            aria-expanded="false"><span></span><span></span><span></span></button>
-        <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a>
-            <div class="nav-group"><button class="nav-trigger">Earth Processes <span>⌄</span></button>
-                <div class="dropdown"><a href="maps.html">01 · Maps & Location</a><a href="tectonics.html">02 · Plate
-                        Tectonics</a><a href="erosion.html">03 · Weathering & Erosion</a><a href="water.html">04 · Water
-                        & Coastlines</a><a href="climate.html">05 · Climate & Biomes</a></div>
-            </div><a href="references.html">References</a>
-        </nav>
-    </header>
-    <main>
-        <section class="page-hero"
-            style="--page-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85')">
-            <div>
-                <p class="eyebrow">EARTH PROCESSES / 04</p>
-                <h1>Fluvial Processes<br><em> Oceans & Coastlines</em></h1>
+<header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span><span>PATAGONIA<small>CHILE · EARTH SCIENCE</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav">
+        <a href="index.html">Home</a><a href="about.html">About</a>
+        <div class="nav-group"><button class="nav-trigger">Earth Processes <span>⌄</span></button>
+            <div class="dropdown">
+                <a href="maps.html">01 · Maps & Location</a><a href="tectonics.html">02 · Plate Tectonics</a>
+                <a href="erosion.html">03 · Weathering & Erosion</a><a href="water.html">04 · Water & Coastlines</a>
+                <a href="climate.html">05 · Climate & Biomes</a>
             </div>
-        </section>
-        
-    </main>
-    <footer class="footer"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>PATAGONIA
-                <small>CHILE · EARTH SCIENCE</small></span></a>
-        <p>A student exploration of the physical geography of southern Chile.</p><span>© 2026 · Educational
-            project</span>
-    </footer>
-    <script src="assets/js/main.js"></script>
-</body>
+        </div>
+        <a href="references.html">References</a>
+    </nav>
+</header>
+<main>
+    <section class="page-hero" style="--page-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85')">
+        <div><p class="eyebrow">EARTH PROCESSES / 04</p><h1>Fluvial Processes<br><em>Oceans & Coastlines</em></h1></div>
+    </section>
 
+    <section class="section-wrap article-layout">
+        <article class="article-main">
+            <p class="eyebrow">04 / Fluvial Processes, Oceans & Coastlines</p>
+            <h2>From the Andes to the Pacific</h2>
+            <p class="lead">Water connects the mountains, glaciers, rivers, lakes, fjords, islands, and ocean of southern Chile. The country has a very long Pacific coastline, and in Patagonia the coast is broken into many channels and fjords shaped by glaciers. These features influence daily life, transportation, trade, tourism, and natural hazards.</p>
+
+            <p class="map-zoom-hint">Click any photograph to enlarge it. Press Escape, use the close button, or click outside the image to return to the page.</p>
+            <div class="map-grid photo-grid">
+                <div class="map-card">
+                    <button class="map-zoom" type="button" data-full-map="images/Torres_del_Paine.webp" data-map-alt="River valley in the Patagonian Andes" aria-label="Enlarge photograph of a Patagonian river valley">
+                        <img src="images/Torres_del_Paine.webp" alt="River valley in the Patagonian Andes" loading="lazy">
+                    </button>
+                    <div class="map-copy">
+                        <h3>Rivers and mountain valleys</h3>
+                        <p>Mountain watersheds collect rain and snowmelt and carry water toward lakes, rivers, and the coast.</p>
+                        <p class="map-credit">Photo: <a href="images/Torres_del_Paine.webp" target="_blank" rel="noopener">Río Paine, Torres del Paine — Wikimedia Commons (CC BY-SA 4.0)</a>.</p>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <button class="map-zoom" type="button" data-full-map="images/Playa_Hermosa.webp" data-map-alt="Pacific Ocean waves along a rocky coast" aria-label="Enlarge photograph of the Pacific coast">
+                        <img src="images/Playa_Hermosa.webp" alt="Pacific Ocean waves along a rocky coast" loading="lazy">
+                    </button>`
+                    <div class="map-copy">
+                        <h3>The Pacific coastline</h3>
+                        <p>Waves, currents, and coastal landforms influence marine ecosystems, ports, and communities.</p>
+                        <p class="map-credit">Photo: <a href="images/Playa_Hermosa.webp" target="_blank" rel="noopener">Playa Hermosa, Pichilemu — Wikimedia Commons (CC BY 2.0)</a>.</p>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <button class="map-zoom" type="button" data-full-map="images/Puerto_Eden.webp" data-map-alt="Fjords and islands in Chilean Patagonia" aria-label="Enlarge photograph of Patagonian fjords">
+                        <img src="images/Puerto_Eden.webp" alt="Fjords and islands in Chilean Patagonia" loading="lazy">
+                    </button>
+                    <div class="map-copy">
+                        <h3>Fjords and islands</h3>
+                        <p>Glacial valleys flooded by the sea create the complex coastline of southern Chile.</p>
+                        <p class="map-credit">Photo: <a href="images/Puerto_Eden.webp target="_blank" rel="noopener">Puerto Edén fjords — Wikimedia Commons</a>.</p>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <button class="map-zoom" type="button" data-full-map="images/Southern_Patagonian_Ice_Field.webp" data-map-alt="Snow and glaciers in the Andes of Patagonia" aria-label="Enlarge photograph of Andean snow and glaciers">
+                        <img src="images/Southern_Patagonian_Ice_Field.webp" alt="Snow and glaciers in the Andes of Patagonia" loading="lazy">
+                    </button>
+                    <div class="map-copy">
+                        <h3>Snow and glaciers</h3>
+                        <p>Snow and glacier melt contribute freshwater to streams and lakes throughout the Andes.</p>
+                        <p class="map-credit">Photo: <a href="images/Southern_Patagonian_Ice_Field.webp" target="_blank" rel="noopener">Grey and Tyndall glaciers — NASA / Wikimedia Commons</a>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <section class="research-section">
+                <h2>1. Flooding in Chile</h2>
+                <p>Flooding is a recurring hazard in parts of Chile, but it does not happen at the same frequency everywhere. In the north, rare but intense rain can cause sudden flash floods and mudflows in normally dry ravines. In central and south-central Chile, floods are more often associated with winter rainstorms that raise river levels. In southern Chile and Patagonia, heavy rain, snowmelt, and steep watersheds can produce rapid changes in streams and rivers. The exact risk depends on the local basin, rainfall, snow conditions, and land use.</p>
+                <p>A major example happened in June 2023. Heavy rain affected central and south-central Chile, from the Valparaíso area toward Biobío. Rivers including the Maipo through Biobío river systems overflowed, and communities experienced flooding, landslides, road closures, and interruptions to basic services. A second major storm affected several of the same regions in August 2023. This shows that damaging floods do not happen on a fixed schedule; they are linked to unusually intense rain, snowmelt, and local river conditions. <a href="https://www.cr2.cl/analisis-cr2-vuelven-los-gigantes-un-analisis-preliminar-de-la-tormenta-ocurrida-entre-el-21-y-26-de-junio-de-2023-en-chile-central/" target="_blank" rel="noopener">The University of Chile's CR2 center explains the June 2023 storm</a>.</p>
+                <p>Chile prepares through SENAPRED, the National Disaster Prevention and Response Service, which coordinates alerts, evacuation instructions, and emergency response with regional and local authorities. Flood risk is also managed through river monitoring, weather forecasts, drainage and flood-control works, and repairs to roads and bridges after storms. Residents should follow official alerts, avoid crossing flooded roads or rivers, know local evacuation routes, and move to higher ground when instructed. <a href="https://www.senapred.gov.cl/inundaciones/" target="_blank" rel="noopener">SENAPRED flood safety guidance</a>.</p>
+            </section>
+
+            <section class="research-section">
+                <h2>2. Land and River Trade Routes</h2>
+                <p>Chile's long, narrow shape and the Andes Mountains strongly affect transportation. The Andes form a high barrier along the eastern border, so the main land connections with Argentina cross mountain passes. One important route is the Los Libertadores (Cristo Redentor) pass between the Santiago region and Mendoza, Argentina. Trucks use it to move goods between Chile, Argentina, and wider South American markets.</p>
+                <p><strong>How geology affects the route:</strong> the road crosses steep, high mountain terrain. Snow, ice, rockfalls, landslides, and winter storms can slow traffic or close the pass. The route is useful because it connects two major economic areas, but it can be less reliable during severe weather. Chile's many rivers are important for water, farming, ecosystems, and hydroelectricity, but they are generally not used as major commercial shipping routes. Their steep gradients, rapids, narrow valleys, and seasonal flow changes make river transport difficult. For long-distance international cargo, roads and seaports are more important.</p>
+                <p><strong>Advantages:</strong> the Andes passes connect Chile to neighboring markets; roads allow goods to reach inland cities; and Pacific ports connect Chile with markets across the ocean. <strong>Disadvantages:</strong> mountain weather can close roads, long distances increase transport costs, and rivers are not suitable for large-scale freight navigation in most of the country. <a href="https://pasosfronterizos.gov.cl/complejos-fronterizos/valparaiso/paso-sistema-cristo-redentor/" target="_blank" rel="noopener">Government of Chile: Los Libertadores border crossing</a>.</p>
+                <h3>Chile's main export destinations (2025)</h3>
+                <p>These are the leading destinations for Chilean exports of goods and services. The value column is in US$ millions. China was the largest destination, followed by the United States and Japan.</p>
+                <table class="data-table">
+                    <thead><tr><th>Destination</th><th>Export value (US$ millions)</th><th>Share of exports</th></tr></thead>
+                    <tbody>
+                        <tr><td>China</td><td>38,969</td><td>35.4%</td></tr>
+                        <tr><td>United States</td><td>18,371</td><td>16.7%</td></tr>
+                        <tr><td>Japan</td><td>8,580</td><td>7.8%</td></tr>
+                        <tr><td>South Korea</td><td>5,015</td><td>4.6%</td></tr>
+                        <tr><td>Brazil</td><td>4,894</td><td>4.4%</td></tr>
+                    </tbody>
+                </table>
+                <h3>Main countries supplying Chile's imports (2025)</h3>
+                <p>The report also groups some imports by trade agreement or regional bloc rather than by individual country. To keep this table focused on countries, the figures below use the individual-country entries reported by SUBREI.</p>
+                <table class="data-table">
+                    <thead><tr><th>Country of origin</th><th>Import value (US$ millions)</th><th>Share of imports</th></tr></thead>
+                    <tbody>
+                        <tr><td>China</td><td>26,410</td><td>28.5%</td></tr>
+                        <tr><td>United States</td><td>16,552</td><td>17.9%</td></tr>
+                        <tr><td>Japan</td><td>2,093</td><td>2.3%</td></tr>
+                        <tr><td>South Korea</td><td>1,787</td><td>1.9%</td></tr>
+                        <tr><td>Vietnam</td><td>1,786</td><td>1.9%</td></tr>
+                        <tr><td>India</td><td>1,452</td><td>1.6%</td></tr>
+                    </tbody>
+                </table>
+                <p>Chile exported US$107.004 billion in goods and imported US$92.662 billion in goods in 2025. Its main exports include copper, lithium, fruit, seafood, and forest and industrial products. Imports include consumer products, machinery, vehicles, fuel, and intermediate goods used by businesses. These trade figures show why reliable road links to neighboring countries and safe Pacific shipping routes are important to Chile's economy. <a href="https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/fichas/informe-comercial_enero_diciembre_2025.pdf" target="_blank" rel="noopener">Source: SUBREI, Chile Foreign Trade Report 2025 (export destinations, pp. 35–36; imports, pp. 41–43)</a>.</p>
+            </section>
+
+            <section class="research-section">
+                <h2>3. Oceans, Ocean Trade Routes, and Islands</h2>
+                <p>The <strong>Pacific Ocean</strong> is Chile's main ocean connection. The cold <strong>Humboldt Current</strong> flows northward along much of the coast. It brings cold, nutrient-rich water toward the surface through upwelling. This supports productive fisheries and marine ecosystems. The cold current also helps cool coastal areas and contributes to dry conditions in northern Chile, together with atmospheric circulation and the Andes. In southern Chile, the climate is also strongly influenced by the westerly winds, frequent storms, and the Southern Ocean.</p>
+                <p>Chile's location on the Pacific gives it direct access to shipping routes across the Pacific, including trade with China, Japan, South Korea, and the United States. In the south, the <strong>Strait of Magellan</strong> and channels around Patagonia and Tierra del Fuego connect the Atlantic and Pacific oceans. Ships can also travel around Cape Horn and through the Drake Passage, although this ocean route is known for difficult weather and rough seas. The Strait of Magellan remains an important navigational passage. Chile's maritime authority describes the sheltered channels and fjords as an alternative route in bad weather. <a href="https://www.directemar.cl/directemar/site/edic/base/port/estrechodemagallanes_en.html" target="_blank" rel="noopener">DIRECTEMAR: navigation through the Strait of Magellan</a>.</p>
+                <p>Chile has many islands. Chiloé and the islands and channels of Patagonia are important to fishing, aquaculture, tourism, and local culture. Tierra del Fuego is shared by Chile and Argentina. Farther out in the Pacific, Rapa Nui (Easter Island) and the Juan Fernández Archipelago are part of Chile's island territory. Their isolation creates transportation challenges, but also supports distinctive cultures, ecosystems, and tourism. <a href="https://www.gob.cl/en/our-country/" target="_blank" rel="noopener">Government of Chile: geography and island territories</a>.</p>
+            </section>
+
+            <section class="research-section">
+                <h2>4. Chile's Coastline</h2>
+                <p>Chile has a very long coastline along the Pacific Ocean. The coast is not regular. In the north and central regions, there are long stretches of cliffs, rocky shores, beaches, and coastal plains. Farther south, especially in Patagonia, the coastline becomes much more irregular, with islands, deep fjords, narrow channels, bays, and peninsulas. Much of this southern landscape was shaped by glaciers that carved valleys and were later flooded by the sea.</p>
+                <p>These features have both benefits and challenges. Natural bays and sheltered channels provide places for ports, fishing, aquaculture, and boat travel. Fjords and islands attract visitors and support marine life. Waves, tides, currents, and storms continually erode, move, and deposit sediment along beaches and river mouths. In Patagonia, steep rocky shores and fjords differ from the sandy beaches and coastal plains found in other regions. Coastal change can affect beaches, dunes, wetlands, roads, and buildings. The irregular coastline and remote settlements can also make road access and emergency response difficult. Coastal communities are exposed to earthquakes, tsunamis, strong waves, and storms.</p>
+            </section>
+
+            <section class="research-section">
+                <h2>5. Hurricanes and Tsunamis</h2>
+                <p>Chile is not normally affected by tropical hurricanes. The cold waters of the eastern South Pacific and the country's location outside the usual tropical cyclone regions make tropical hurricanes extremely unlikely. However, Chile does experience powerful winter storms, strong winds, heavy rain, and coastal waves. These storms can cause flooding and damage even though they are not hurricanes.</p>
+                <p><strong>Tsunamis are a serious hazard.</strong> Chile lies along a tectonic plate boundary where large earthquakes can move the seafloor. On May 22, 1960, a magnitude 9.5 earthquake near Valdivia generated a destructive tsunami. Waves reached parts of the Chilean coast and traveled across the Pacific to places such as Hawaii and Japan. On February 27, 2010, a magnitude 8.8 earthquake off central Chile also generated a tsunami. These events led to stronger public awareness, tsunami evacuation maps, marked routes, sirens, drills, and warning systems. <a href="https://sos.noaa.gov/catalog/datasets/tsunami-historical-series-chile-1960/" target="_blank" rel="noopener">NOAA: 1960 Chile tsunami</a> · <a href="https://sos.noaa.gov/catalog/datasets/tsunami-historical-series-chile-2010/" target="_blank" rel="noopener">NOAA: 2010 Chile tsunami</a>.</p>
+                <p><strong>Explore the event:</strong> NOAA provides a tsunami animation and historical data about the 1960 earthquake and the waves that crossed the Pacific. <a class="video-link" href="https://sos.noaa.gov/catalog/datasets/tsunami-historical-series-chile-1960/" target="_blank" rel="noopener">View NOAA's 1960 Chile tsunami visualization and video resources ↗</a></p>
+            </section>
+
+            <div class="callout">
+                <span class="callout-label">Follow the water</span>
+                <h3>Snow and ice → streams → rivers and lakes → fjords and ocean</h3>
+                <p>This pathway shows how water moves through a mountain watershed. In Chile, the same water systems can support ecosystems and communities, but intense rain and rapid snowmelt can also create flood hazards.</p>
+            </div>
+
+            <section class="research-section">
+                <h2>Sources and further reading</h2>
+                <ul class="source-list">
+                    <li><a href="https://www.senapred.gov.cl/inundaciones/" target="_blank" rel="noopener">SENAPRED — Floods: prevention and safety information</a></li>
+                    <li><a href="https://www.cr2.cl/analisis-cr2-vuelven-los-gigantes-un-analisis-preliminar-de-la-tormenta-ocurrida-entre-el-21-y-26-de-junio-de-2023-en-chile-central/" target="_blank" rel="noopener">Center for Climate and Resilience Research (CR2), University of Chile — June 2023 storm</a></li>
+                    <li><a href="https://pasosfronterizos.gov.cl/complejos-fronterizos/valparaiso/paso-sistema-cristo-redentor/" target="_blank" rel="noopener">Government of Chile — Los Libertadores border crossing</a></li>
+                    <li><a href="https://www.usgs.gov/centers/national-minerals-information-center/chile" target="_blank" rel="noopener">U.S. Geological Survey — Chile mineral industry and trade</a></li>
+                    <li><a href="https://www.directemar.cl/directemar/site/edic/base/port/estrechodemagallanes_en.html" target="_blank" rel="noopener">DIRECTEMAR — Strait of Magellan navigation</a></li>
+                    <li><a href="https://www.gob.cl/en/our-country/" target="_blank" rel="noopener">Government of Chile — Geography, coastline, and islands</a></li>
+                    <li><a href="https://sos.noaa.gov/catalog/datasets/tsunami-historical-series-chile-1960/" target="_blank" rel="noopener">NOAA — 1960 Chile tsunami</a></li>
+                    <li><a href="https://sos.noaa.gov/catalog/datasets/tsunami-historical-series-chile-2010/" target="_blank" rel="noopener">NOAA — 2010 Chile tsunami</a></li>
+                    <li><a href="https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/fichas/informe-comercial_enero_diciembre_2025.pdf" target="_blank" rel="noopener">SUBREI — Chile annual foreign trade report, 2025 (Spanish)</a></li>
+                    <li><a href="https://www.shoa.cl/servicios/tsunami/" target="_blank" rel="noopener">SHOA — Chilean tsunami information and evacuation resources</a></li>
+                    <li><a href="https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-currents" target="_blank" rel="noopener">NOAA — Ocean currents and how they work</a></li>
+                    <li><a href="https://commons.wikimedia.org/wiki/Category:Torres_del_Paine_National_Park" target="_blank" rel="noopener">Wikimedia Commons — Torres del Paine photographs</a></li>
+                    <li><a href="https://commons.wikimedia.org/wiki/Category:Patagonia,_Chile" target="_blank" rel="noopener">Wikimedia Commons — Chilean Patagonia photographs</a></li>
+                    <li><a href="https://cienciasdelmar.uv.cl/images/academicos/Publicaciones/italo_masotti/Grez2020_Article_EvidenceOfClimate-drivenChange_1_1.pdf" target="_blank" rel="noopener">Scientific study — Ocean and climate processes along the Chilean coast</a></li>
+                </ul>
+                <p class="small-note">The four photographs are loaded directly from Wikimedia Commons and can be enlarged with the lightbox. Each photo credit links to its source and license information.</p>
+            </section>
+            <p class="small-note">Continue exploring: <a href="references.html">view the project references</a> for sources and further reading.</p>
+        </article>
+        <aside class="article-aside">
+            <span class="aside-number">04</span><p>FIELD NOTES</p>
+            <h3>Fluvial Processes, Oceans & Coastlines</h3><div class="aside-rule"></div>
+            <p>Look closely at the landscape. Notice how the Andes, rivers, glaciers, and Pacific Ocean are connected, and how these physical features influence transportation, trade, and natural hazards.</p>
+            <a href="about.html">About this project ↗</a>
+        </aside>
+    </section>
+</main>
+<footer class="footer">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span><span>PATAGONIA<small>CHILE · EARTH SCIENCE</small></span></a>
+    <p>A student exploration of the physical geography of southern Chile.</p><span>© 2026 · Educational project</span>
+</footer>
+<dialog class="map-lightbox" id="map-lightbox" aria-label="Enlarged photograph">
+    <button class="map-lightbox-close" type="button" aria-label="Close enlarged photograph">&times;</button>
+    <img id="map-lightbox-image" src="" alt="">
+</dialog>
+<script>
+(() => {
+    const dialog = document.getElementById('map-lightbox');
+    const enlargedImage = document.getElementById('map-lightbox-image');
+    const closeButton = dialog.querySelector('.map-lightbox-close');
+    document.querySelectorAll('[data-full-map]').forEach((photoButton) => {
+        photoButton.addEventListener('click', () => {
+            enlargedImage.src = photoButton.dataset.fullMap;
+            enlargedImage.alt = photoButton.dataset.mapAlt || 'Enlarged photograph';
+            dialog.showModal();
+        });
+    });
+    closeButton.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (event) => {
+        if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('close', () => { enlargedImage.src = ''; });
+})();
+</script>
+<script src="assets/js/main.js"></script>
+</body>
 </html>
