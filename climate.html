@@ -9,6 +9,24 @@
         href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+
+    .photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.5rem 0}
+    .photo-card{border:1px solid rgba(80,90,75,.2);background:#fff;border-radius:12px;overflow:hidden;margin:1.5rem 0}
+    .photo-grid .photo-card{margin:0}
+    .photo-thumb{display:flex;width:100%;height:360px;padding:0;border:0;background:#f2f0e9;cursor:zoom-in;align-items:center;justify-content:center;overflow:hidden}
+    .photo-thumb img{display:block;width:100%;height:100%;object-fit:contain}
+    .photo-thumb:focus-visible{outline:3px solid #9b8663;outline-offset:-3px}
+    .photo-card figcaption{padding:1rem 1.2rem;color:#666;font-size:.88rem;line-height:1.55}
+    .photo-zoom-hint{margin:.75rem 0 1rem;padding:.65rem 1rem;background:#f5f3ed;border-left:3px solid #9b8663;color:#666;font-size:.85rem;line-height:1.5}
+    .map-lightbox{width:min(96vw,1400px);max-width:none;max-height:94vh;padding:0;border:0;border-radius:12px;background:#171714;overflow:hidden}
+    .map-lightbox::backdrop{background:rgba(0,0,0,.82)}
+    .map-lightbox img{display:block;width:100%;height:88vh;max-height:88vh;object-fit:contain;background:#171714}
+    .map-lightbox-close{position:absolute;top:.75rem;right:.75rem;width:2.5rem;height:2.5rem;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#222;font-size:1.5rem;line-height:1;cursor:pointer}
+    .climate-map-card{border:1px solid rgba(80,90,75,.2);background:#fff;border-radius:12px;overflow:hidden;margin:1.5rem 0}
+    .climate-map-card .map-copy{padding:1.1rem 1.2rem}
+    @media(max-width:700px){.photo-grid{grid-template-columns:1fr}.photo-thumb{height:280px}.map-lightbox{width:98vw}.map-lightbox img{height:82vh;max-height:82vh}}
+    </style>
 </head>
 
 <body>
@@ -31,14 +49,189 @@
                 <h1>Climate Controls<br><em> Biomes & Climate Change</em></h1>
             </div>
         </section>
-       
+        <section class="section-wrap article-layout">
+            <article class="article-main">
+                <p class="eyebrow">05 / Climate, Weather & Living Systems</p>
+                <h2>Chile: a country shaped by climate</h2>
+                <p class="lead">Chile stretches for more than 4,000 km along the Pacific coast, from the subtropical north to the cold subantarctic south. Its latitude, the Pacific Ocean, the Andes Mountains, and the Humboldt Current create strong differences in temperature, rainfall, vegetation, and wildlife. Patagonia is one part of this larger national climate system.</p>
+
+                <h3>01 / Global position and weather patterns</h3>
+                <p>Chile extends roughly from 17°S to 56°S. This long north–south position places different parts of the country under different parts of Earth's global circulation system. Northern Chile lies near the subtropical high-pressure belt, where air tends to descend. Descending air suppresses cloud formation and helps explain the extreme aridity of the Atacama Desert. The cold Humboldt Current also cools the air along the Pacific coast, limiting evaporation and helping maintain coastal desert conditions and frequent low clouds or fog.</p>
+                <p>Central Chile is influenced by the seasonal movement of the subtropical high-pressure belt. In summer, the high-pressure system shifts south and blocks many rain-bearing storms, producing a dry Mediterranean summer. In winter, it moves north and mid-latitude weather systems can bring rain. Farther south, the prevailing westerlies (winds that generally blow from west to east in the mid-latitudes) carry moist air from the Pacific toward Patagonia. The Andes force this air to rise, cool, and release precipitation on the western side. After crossing the mountains, air descends toward the east and becomes drier, creating a rain-shadow effect across parts of Argentine Patagonia and the eastern Chilean Andes.</p>
+                <p>Global precipitation patterns therefore change greatly along Chile: the north is extremely dry, central Chile receives much of its rain in winter, and southern Chile and western Patagonia are much wetter. The Andes also create sharp local differences over short distances. These are regional patterns, not a rule that every location has identical weather.</p>
+
+                <figure class="photo-card">
+                    <button class="photo-thumb" type="button" data-full-map="images/1 desert.webp" data-map-alt="Dry landscape in the Atacama Desert of northern Chile" aria-label="Enlarge image: Dry landscape in the Atacama Desert of northern Chile">
+                        <img src="images/1 desert.webp" alt="Dry landscape in the Atacama Desert of northern Chile" loading="lazy">
+                    </button>
+                    <figcaption>The Atacama Desert illustrates the very dry conditions of northern Chile. Photo: Wikimedia Commons.</figcaption>
+                </figure>
+
+                <h3>02 / Severe weather in Chile</h3>
+                <p>Chile experiences several types of severe weather. Their frequency and impacts vary by region:</p>
+                <ul>
+                    <li><strong>Floods and intense rainfall:</strong> Winter storms can cause rivers to overflow, flash floods, and landslides, especially in central and southern Chile. In June 2023, a major storm affected the area from Valparaíso to Biobío. Rivers overflowed, roads and bridges were damaged, and communities were isolated.</li>
+                    <li><strong>Wildfires:</strong> Hot, dry, and windy conditions can help fires spread through forests, shrublands, and areas where homes meet vegetation. The February 2024 fires in the Valparaíso Region affected urban–wildland areas, including the surroundings of the Lago Peñuelas National Reserve.</li>
+                    <li><strong>Tornadoes and waterspouts:</strong> They are uncommon, but they do occur. The Chilean Meteorological Directorate documented tornadoes in the Biobío Region on May 30–31, 2019, including events affecting Los Ángeles and the Concepción–Talcahuano area.</li>
+                    <li><strong>Drought and heat:</strong> Central Chile has experienced a prolonged period of below-average rainfall, increasing pressure on water supplies, agriculture, and ecosystems. Heat and drought can also increase wildfire risk.</li>
+                    <li><strong>Snowstorms and strong winds:</strong> Cold fronts and intense winds affect the Andes and Patagonia, where snow, low temperatures, and rapidly changing conditions can disrupt travel and outdoor activities.</li>
+                </ul>
+                <p>Chile is not commonly affected by tropical hurricanes because the nearby eastern South Pacific is generally too cool and the regional atmospheric conditions are unfavorable for their development. However, strong extratropical storms can still bring damaging wind and heavy rain.</p>
+
+                <div class="callout">
+                    <span class="callout-label">A documented example</span>
+                    <h3>Biobío tornadoes, May 2019</h3>
+                    <p>The Chilean Meteorological Directorate classified the Los Ángeles tornado as EF-2 and the Concepción event as EF-1 in its preliminary assessment. This is a useful reminder that tornadoes are rare in Chile, but not impossible.</p>
+                    <a href="https://climatologia.meteochile.gob.cl/publicaciones/climaHoy/climaHoy20201204.pdf" target="_blank" rel="noopener">Read the Chilean Meteorological Directorate report ↗</a>
+                </div>
+
+                <h3>03 / Climate classification: Köppen</h3>
+                <p>The Köppen–Geiger system groups climates using long-term patterns of temperature and precipitation. Chile contains many climate types because it covers a wide range of latitudes and elevations. The following are important examples across continental Chile; local conditions and high-elevation zones add further subtypes.</p>
+                <div class="data-table-wrap">
+                    <table class="data-table">
+                        <thead><tr><th>Köppen type</th><th>Where it occurs</th><th>Brief description</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>BWh / BWk</strong></td><td>Atacama and other northern desert areas</td><td>Hot desert (BWh) or cold desert (BWk); extremely low precipitation.</td></tr>
+                            <tr><td><strong>BSk</strong></td><td>Dry steppe areas, including parts of the north and Patagonia</td><td>Cold semi-arid climate; rainfall is low, but generally greater than in a desert.</td></tr>
+                            <tr><td><strong>Csa / Csb</strong></td><td>Central Chile</td><td>Mediterranean climate with dry summers and wetter winters. Csa has hotter summers; Csb has warm, less hot summers.</td></tr>
+                            <tr><td><strong>Cfb</strong></td><td>Much of southern Chile and parts of the temperate forest region</td><td>Temperate oceanic climate, with precipitation through the year and relatively mild temperatures.</td></tr>
+                            <tr><td><strong>Cfc</strong></td><td>Some far-southern and exposed coastal areas</td><td>Subpolar oceanic climate; cool summers, cold winters, and moisture in every season.</td></tr>
+                            <tr><td><strong>ET</strong></td><td>High Andes and some far-southern areas</td><td>Tundra climate; the warmest month averages below 10°C, limiting tree growth.</td></tr>
+                            <tr><td><strong>EF</strong></td><td>High mountain ice and permanent ice fields</td><td>Ice-cap climate; even the warmest month averages below 0°C.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small-note">These examples are a simplified guide, not a complete list of every Chilean subtype. A national map based on Sarricolea et al. (2017) identifies 25 Köppen–Geiger climate types.</p>
+
+                <div class="map-panel">
+                    <h4>Explore the national Köppen–Geiger climate map</h4>
+                    <figure class="photo-card">
+                        <button class="photo-thumb" type="button" data-full-map="images/Koppen climate.webp" data-map-alt="Köppen–Geiger climate classification map of Chile" aria-label="Enlarge the Köppen–Geiger climate map of Chile">
+                            <img src="images/Koppen climate.webp" alt="Köppen–Geiger climate classification map of Chile" loading="lazy">
+                        </button>
+                        <figcaption>Map: Köppen–Geiger climate types in Chile. Based on the climate classification work of Beck and colleagues. Open the image to inspect the climate zones.</figcaption>
+                    </figure>
+                    <p>The official Chilean Geoportal catalog includes a 1:1,500,000 climate map showing the 25 climate types identified for Chile.</p>
+                    <a class="text-link" href="https://geoportal.cl/geoportal/catalog?action=search&amp;searchText=clasificaci%C3%B3n+de+K%C3%B6ppen" target="_blank" rel="noopener">Open the Chile climate map in Geoportal ↗</a>
+                    <p class="small-note">The map is listed as “Zonas climáticas de Chile según Köppen-Geiger escala 1:1.500.000.”</p>
+                </div>
+
+                <h3>04 / Biomes and people</h3>
+                <p>Chile contains a series of ecosystems that change from north to south and from the coast to the Andes. These include:</p>
+                <ul>
+                    <li><strong>Desert and high-Andean puna:</strong> Northern Chile has extremely dry desert landscapes, salt flats, sparse shrubs, and high-altitude grasslands. Communities have adapted to scarce water through specialized agriculture, pastoralism, and water management.</li>
+                    <li><strong>Chilean matorral and sclerophyll forest:</strong> Central Chile has drought-adapted shrubs and trees with tough, evergreen leaves. This region supports agriculture and a large share of the country's population, but native vegetation is under pressure from urban growth, farming, drought, and fires.</li>
+                    <li><strong>Valdivian temperate rainforest:</strong> Southern Chile has moist forests with native trees, ferns, mosses, and a high level of biodiversity. Forests are important for water regulation, cultural identity, timber, and tourism.</li>
+                    <li><strong>Magellanic and subpolar forests:</strong> Farther south, cool and wet conditions support lenga, coigüe, and other cold-adapted forest communities, along with peatlands and wetlands.</li>
+                    <li><strong>Patagonian steppe:</strong> East of the Andes, drier conditions support grasses and low shrubs. Sheep ranching, wildlife, and tourism are important parts of the regional economy.</li>
+                    <li><strong>Andean alpine and ice environments:</strong> High mountains include alpine vegetation, rock, snow, glaciers, and ice fields. These environments store freshwater and influence water supplies downstream.</li>
+                </ul>
+                <p>Biomes can connect society through shared landscapes, food traditions, Indigenous knowledge, recreation, and regional identity. They can also contribute to conflicts when people compete over land, water, forests, grazing areas, mining, conservation, and tourism. For example, water is limited in the north and central regions, while forest use and conservation can create competing priorities in the south. These differences do not automatically divide people; decisions about access and management are what often create tensions.</p>
+
+                <figure class="photo-card">
+                    <button class="photo-thumb" type="button" data-full-map="images/parque nacional.webp" data-map-alt="Dense green temperate rainforest vegetation in southern Chile" aria-label="Enlarge image: Dense green temperate rainforest vegetation in southern Chile">
+                        <img src="images/parque nacional.webp" alt="Dense green temperate rainforest vegetation in southern Chile" loading="lazy">
+                    </button>
+                    <figcaption>Temperate rainforest is one of the distinctive ecosystems of southern Chile. Photo: Bjørn Christian Tørrissen.</figcaption>
+                </figure>
+
+                <h3>05 / Native plants: food, materials, and medicine</h3>
+                <p>Native plants have long provided food, materials, and cultural value to communities in Chile. Examples include:</p>
+                <ul>
+                    <li><strong>Pehuén / Araucaria (Araucaria araucana):</strong> Its edible seeds, called piñones, have been an important traditional food for Mapuche-Pehuenche communities. The species is culturally significant and protected; gathering and use are subject to conservation rules.</li>
+                    <li><strong>Murta (Ugni molinae):</strong> A native shrub whose small berries are eaten fresh and used in jams, desserts, and other foods.</li>
+                    <li><strong>Chilean hazelnut (Gevuina avellana):</strong> Produces edible nuts and has other uses, including oil.</li>
+                    <li><strong>Boldo (Peumus boldus):</strong> Its leaves have a long history of traditional use, especially in infusions associated with digestion. Traditional use does not prove that a plant is safe or effective as a treatment.</li>
+                    <li><strong>Canelo (Drimys winteri):</strong> A tree with deep cultural importance, especially for the Mapuche. Its bark and leaves have documented traditional medicinal uses.</li>
+                </ul>
+                <p>Some native plants are harmful. Litre (Lithraea caustica), an endemic Chilean tree or shrub, can cause skin irritation in people who touch it. Deu or matarratones (Coriaria ruscifolia) is poisonous if ingested. The Chilean Public Health Institute maintains a list of toxic plants found in the country. Never eat wild plants based only on appearance or traditional stories.</p>
+
+                <div class="photo-grid">
+                    <figure class="photo-card">
+                    <button class="photo-thumb" type="button" data-full-map="images/pinones.webp" data-map-alt="Araucaria araucana tree cones and seeds" aria-label="Enlarge image: Araucaria araucana tree cones and seeds">
+                        <img src="images/pinones.webp" alt="Araucaria araucana tree cones and seeds" loading="lazy">
+                    </button>
+                    <figcaption>Araucaria cones and piñones.</figcaption>
+                </figure>
+                    <figure class="photo-card">
+                    <button class="photo-thumb" type="button" data-full-map="images/murtilla.webp" data-map-alt="Murta plant and berries" aria-label="Enlarge image: Murta plant and berries">
+                        <img src="images/murtilla.webp" alt="Murta plant and berries" loading="lazy">
+                    </button>
+                    <figcaption>Murta berries.</figcaption>
+                </figure>
+                </div>
+
+                <h3>06 / Native animals: resources and risks</h3>
+                <p>Native animals are part of Chile's ecosystems and cultural history. Their roles are not all the same:</p>
+                <ul>
+                    <li><strong>Guanaco (Lama guanicoe):</strong> A native South American camelid found in Patagonia. It was an important source of meat and clothing material for Indigenous peoples, including the Selk’nam of Tierra del Fuego. Today, it is protected wildlife and an important part of the steppe ecosystem; it is not a domesticated pack animal in Chile.</li>
+                    <li><strong>Vicuña (Vicugna vicugna):</strong> A wild Andean camelid valued for its exceptionally fine fiber. Its fiber is obtained under regulated conservation programs; the species is not ordinary livestock.</li>
+                    <li><strong>Huemul (Hippocamelus bisulcus):</strong> An endangered native deer of the southern Andes. It has cultural and conservation importance, rather than being a farm or transport animal.</li>
+                    <li><strong>Andean condor (Vultur gryphus):</strong> A large scavenging bird that helps ecosystems by consuming carrion. It is not a dangerous predator of people.</li>
+                    <li><strong>Puma (Puma concolor):</strong> A native predator that helps regulate prey populations. Attacks on people are rare, but people should keep a safe distance and never approach or feed one.</li>
+                    <li><strong>Foxes and other native wildlife:</strong> Culpeo and chilla foxes are important predators and scavengers. They may approach food around settlements, so wildlife should not be fed.</li>
+                </ul>
+                <p>Chile's best-known potentially medically dangerous animals include some spiders rather than large wild mammals. The Chilean government identifies the recluse spider (araña de rincón, Loxosceles laeta) and the black widow (viuda negra, Latrodectus species) as spiders whose bites can cause serious illness. They are not native mammals or part of the food system, but they are relevant to public safety. If a bite is suspected, seek urgent medical advice.</p>
+
+                <figure class="photo-card">
+                    <button class="photo-thumb" type="button" data-full-map="images/guanaco.webp" data-map-alt="Guanaco standing in a Patagonian landscape" aria-label="Enlarge image: Guanaco standing in a Patagonian landscape">
+                        <img src="images/guanaco.webp" alt="Guanaco standing in a Patagonian landscape" loading="lazy">
+                    </button>
+                    <figcaption>The guanaco is a characteristic native herbivore of Patagonia. Photo: Wikimedia Commons.</figcaption>
+                </figure>
+
+                <h3>07 / Bring the research to life</h3>
+                <p class="photo-zoom-hint">Click any photograph or the climate map to enlarge it. Press Escape, click the close button, or click outside the image to return to the page.</p>
+                <p>Use the climate map above to compare the desert north, Mediterranean center, and rainy south. Then compare the map with the photographs on this page: climate helps explain why the vegetation and wildlife are so different from one region to another.</p>
+                <div class="callout">
+                    <span class="callout-label">Key idea</span>
+                    <h3>One country, many climate systems</h3>
+                    <p>Chile's long shape means that latitude, ocean currents, global winds, and the Andes interact differently from region to region. These climate patterns help explain its severe-weather risks, diverse biomes, and the close relationship between people and their environments.</p>
+                </div>
+                <p class="small-note">Sources for this page are listed alphabetically and formatted in APA style on the separate <a href="references.html">References page</a>.</p>
+            </article>
+            <aside class="article-aside"><span class="aside-number">05</span>
+                <p>FIELD NOTES</p>
+                <h3>Climate Controls, Biomes & Climate Change</h3>
+                <div class="aside-rule"></div>
+                <p>Look closely at the landscape. Notice the shape of the land, the movement of water, and the
+                    relationship between living things and their environment.</p><a href="about.html">About this project
+                    ↗</a>
+            </aside>
+        </section>
     </main>
+    <dialog class="map-lightbox" id="map-lightbox" aria-label="Enlarged photograph or climate map">
+        <button class="map-lightbox-close" type="button" aria-label="Close enlarged image">&times;</button>
+        <img id="map-lightbox-image" src="" alt="">
+    </dialog>
     <footer class="footer"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>PATAGONIA
                 <small>CHILE · EARTH SCIENCE</small></span></a>
         <p>A student exploration of the physical geography of southern Chile.</p><span>© 2026 · Educational
             project</span>
     </footer>
     <script src="assets/js/main.js"></script>
+
+    <script>
+      (() => {
+        const dialog = document.getElementById('map-lightbox');
+        const enlargedImage = document.getElementById('map-lightbox-image');
+        const closeButton = dialog.querySelector('.map-lightbox-close');
+
+        document.querySelectorAll('[data-full-map]').forEach((imageButton) => {
+          imageButton.addEventListener('click', () => {
+            enlargedImage.src = imageButton.dataset.fullMap;
+            enlargedImage.alt = imageButton.dataset.mapAlt || 'Enlarged image';
+            dialog.showModal();
+          });
+        });
+
+        closeButton.addEventListener('click', () => dialog.close());
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog) dialog.close();
+        });
+      })();
+    </script>
+
 </body>
 
 </html>
